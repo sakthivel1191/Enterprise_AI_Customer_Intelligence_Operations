@@ -1,0 +1,24 @@
+Document ID: POL-006
+
+Title: Customer Data Privacy
+
+Department: Security
+
+Document Owner: Data Protection Team
+
+Policy:
+Customer personal information must only be accessed for approved business purposes.
+
+Service Level Agreement:
+Reported privacy incidents must be acknowledged within 1 business day.
+
+Escalation Procedure:
+Suspected data breaches must be escalated immediately to the Security Manager.
+
+Performance Metric:
+All confirmed privacy incidents must have an audit record.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-013,Service Availability,Technology,Infrastructure Team,Production services must be monitored continuously for availability and performance.,Critical service outages require immediate incident response.,Major outages must be escalated to the Infrastructure Manager.,Monthly service availability target is 99.9 percent.,Active

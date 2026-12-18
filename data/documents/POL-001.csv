@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-001,Customer Refund Policy,Finance,Finance Operations,Customers can request a refund within 30 calendar days of purchase.,Refund requests must be reviewed within 3 business days.,Unresolved refund disputes must be escalated to the Finance Manager.,Refund processing target is 95 percent within the defined SLA.,Active

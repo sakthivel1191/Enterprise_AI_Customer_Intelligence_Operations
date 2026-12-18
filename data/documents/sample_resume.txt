@@ -1,0 +1,15 @@
+Name: Arun Kumar
+Email: arun@example.com
+Professional Summary:
+Python Developer with 2 years of experience in software development.
+Skills:
+Python, SQL, FastAPI, Pandas, Machine Learning, Git
+Experience:
+Python Developer at ABC Technologies.
+Worked from January 2024 to December 2025.
+Education:
+Bachelor of Computer Science.
+Projects:
+1. Customer Support Ticket Classification.
+2. Employee Management API.
+3. Machine Learning Prediction System.

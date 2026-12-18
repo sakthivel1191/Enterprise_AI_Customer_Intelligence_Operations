@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-009,Customer Complaint Handling,Customer Support,Customer Experience Team,Every customer complaint must receive a ticket number and assigned priority.,High-priority complaints should receive an initial response within 2 hours.,Unresolved high-priority complaints must be escalated to the Support Manager.,Customer complaint resolution target is 90 percent within SLA.,Active

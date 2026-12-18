@@ -1,0 +1,214 @@
+{
+    "data/documents/POL-001.csv": {
+        "hash": "13fedca725fc3af09a63dfc6c02c252eb8ad276ef0db72a432607bf60f045094",
+        "chunks": 1
+    },
+    "data/documents/POL-001.docx": {
+        "hash": "200abc4af5ed1fb7e9615ee15c6bc59d6fdcd207f45f78772ea8a2eb8ae0c025",
+        "chunks": 1
+    },
+    "data/documents/POL-001.pdf": {
+        "hash": "966c33f4dfb3bf0a005a4e160990dc305adbf0890061583e32942bf65efb69d0",
+        "chunks": 2
+    },
+    "data/documents/POL-001.txt": {
+        "hash": "ed1a8679c99155b73bb0e60134c35aba01b600d57e14a557a147c916295c35f7",
+        "chunks": 2
+    },
+    "data/documents/POL-002.csv": {
+        "hash": "1950af966651eee66b21c15cbb2d314fdeec666e9e4e5cf018a7c72ed390926f",
+        "chunks": 1
+    },
+    "data/documents/POL-002.docx": {
+        "hash": "b03682542f03d278f506466167f34628ec72b69574873a569a4c842723905321",
+        "chunks": 1
+    },
+    "data/documents/POL-002.pdf": {
+        "hash": "3d9048543646eadd604ac0f3aa934ea99d2837a976e6700e76cd374a663403ea",
+        "chunks": 2
+    },
+    "data/documents/POL-002.txt": {
+        "hash": "e386097bf448456b6456a7312133d21631b06c6c671cc137bed0c43a02cd9ea6",
+        "chunks": 2
+    },
+    "data/documents/POL-003.csv": {
+        "hash": "bd99fbc34254ca529f1acf56ca5087cee585a169563937e8581e40f21026a5ef",
+        "chunks": 1
+    },
+    "data/documents/POL-003.docx": {
+        "hash": "24f8c7658672477690346ce090e14b7a615c3242435168047e373e18831e1027",
+        "chunks": 1
+    },
+    "data/documents/POL-003.pdf": {
+        "hash": "4a1c852065916a72deea36b318551335a714ca423816c2530bada785a9841918",
+        "chunks": 2
+    },
+    "data/documents/POL-003.txt": {
+        "hash": "700c6980762ad13bffab4232abacc5f945a33ed0693f28b99c28c020c6b0f0a3",
+        "chunks": 2
+    },
+    "data/documents/POL-004.csv": {
+        "hash": "71aa7ba1b3e13f76bf9c9b248a056845983f341679d02a7d896851178ca0eb94",
+        "chunks": 1
+    },
+    "data/documents/POL-004.docx": {
+        "hash": "9623af6f9dc5c556b358ef1bad796d9c1fa3d2505c152a33fc929cda6a5ef385",
+        "chunks": 1
+    },
+    "data/documents/POL-004.pdf": {
+        "hash": "3411baace44bcdc4527325e3ba3a05bdcbdd5ae6c6f2066d1dcb8c695237d7fe",
+        "chunks": 2
+    },
+    "data/documents/POL-004.txt": {
+        "hash": "265efc19a2d9e4aef950ba4d15b64f3c7c8caa48b0c6ac49e788aa4cb6e64d32",
+        "chunks": 2
+    },
+    "data/documents/POL-005.csv": {
+        "hash": "2231f558dfda6190cae3f447b399784a3335a60eeb172cc44823e722d347fed7",
+        "chunks": 1
+    },
+    "data/documents/POL-005.docx": {
+        "hash": "b35b7a80ec26bfb209b3d141c7d038448b0b0b306a9fb7faa476df091e2007d5",
+        "chunks": 1
+    },
+    "data/documents/POL-005.pdf": {
+        "hash": "e8bee1de0f05e4a899a21540e77bb281724d4707af8de93a0473b181d653018b",
+        "chunks": 2
+    },
+    "data/documents/POL-005.txt": {
+        "hash": "bb6ed754f3cb0466f7410bd49093f8a2d22e773a624fa75589ddb10f7fdd2a15",
+        "chunks": 2
+    },
+    "data/documents/POL-006.csv": {
+        "hash": "09b4e745b0ffed6dbb19fb26fb67f50c4bbd5120c2d4fcfefa52a248478bf3ba",
+        "chunks": 1
+    },
+    "data/documents/POL-006.docx": {
+        "hash": "62d2f62a297a8ec7bf7c21d9cb58069ddb9ab82e41391bd8073036656f6fcd27",
+        "chunks": 1
+    },
+    "data/documents/POL-006.pdf": {
+        "hash": "9f87dd27372d9c167157b866f0c7073892a8e225dfcdad0129874df320c0764d",
+        "chunks": 2
+    },
+    "data/documents/POL-006.txt": {
+        "hash": "8d05c852a45f4a408978fed93cdb5ce846d62e4c06f73c420d6aa5992032e0b0",
+        "chunks": 2
+    },
+    "data/documents/POL-007.csv": {
+        "hash": "294dee7ea8941b07f71b9289af03e5a44a4a70793c29e604a2523587e3089cf7",
+        "chunks": 1
+    },
+    "data/documents/POL-007.docx": {
+        "hash": "0a92762bb08198123018472beb923118e727ab95aee7e37accedac69f721c034",
+        "chunks": 1
+    },
+    "data/documents/POL-007.pdf": {
+        "hash": "f7a21bc9966a5a8d1fea9e281d58df564fbc601555534b513296b94bb053efc1",
+        "chunks": 2
+    },
+    "data/documents/POL-007.txt": {
+        "hash": "7c3b052923ab9c7256eadd3c9460f3af2a7bade3b2e2c81faa6f6fd58dabd750",
+        "chunks": 2
+    },
+    "data/documents/POL-008.csv": {
+        "hash": "8f142b2e11d336cd7e0236a244b3002a1f90c6bd3361992a2f2b45a68f0e9d5e",
+        "chunks": 1
+    },
+    "data/documents/POL-008.docx": {
+        "hash": "364036a7630f6e2b9f1f8afa070588bbe968b767eb3d63f79e910cbe8b886d50",
+        "chunks": 1
+    },
+    "data/documents/POL-008.pdf": {
+        "hash": "f5e7090619048e716dcc1d513d85e5678f705fb0cb00b88dea345a60838923df",
+        "chunks": 2
+    },
+    "data/documents/POL-008.txt": {
+        "hash": "e3e48ba73d210c8be7ff97e5a163100ee90e29756328b893305f3936e45c7ade",
+        "chunks": 2
+    },
+    "data/documents/POL-009.csv": {
+        "hash": "f51b54cd034a121ad0cc68bc149c4e6765fff435fe0478ceda4a8c2552a136c3",
+        "chunks": 1
+    },
+    "data/documents/POL-009.docx": {
+        "hash": "0edb3de63e2ef84366d27bf9a54185df32510bd36cfb9337b2e662a346d39bb3",
+        "chunks": 2
+    },
+    "data/documents/POL-009.pdf": {
+        "hash": "90520ad4e68e244c6ef02d44db99a5ea7991c452009420501b4a9296ea8c3aaa",
+        "chunks": 2
+    },
+    "data/documents/POL-009.txt": {
+        "hash": "e6b2a295f09d5b148173c638256593cd76e0562126cffbcabc43422a7f234732",
+        "chunks": 2
+    },
+    "data/documents/POL-010.csv": {
+        "hash": "3eeb3aaf43b8d109cc2ecb42a2da57e33dcdaefb7c8b29a3b5ce816dd01f1908",
+        "chunks": 1
+    },
+    "data/documents/POL-010.docx": {
+        "hash": "82c1c2fbf4e56f0a0fcd695590b11b38912af2b79d06eb08aba20560480391f3",
+        "chunks": 1
+    },
+    "data/documents/POL-010.pdf": {
+        "hash": "8fb1585de859402408702af62818e01df5fdd15a28724674b6bc5a20d49896fa",
+        "chunks": 2
+    },
+    "data/documents/POL-010.txt": {
+        "hash": "5bab51ba34622cbd48adcbd7992007a3653fcfbc9aa1b49c9e33d203a986e770",
+        "chunks": 2
+    },
+    "data/documents/POL-011.csv": {
+        "hash": "615362861902cbf9fdf73fc7871f859f3adc5b94637b1d4bfa1626724023ea34",
+        "chunks": 1
+    },
+    "data/documents/POL-011.docx": {
+        "hash": "414b8d64c6d94fa10f18581ff59ac3d6e64d539582e1f9ea3171449414e5d058",
+        "chunks": 1
+    },
+    "data/documents/POL-011.pdf": {
+        "hash": "b3a54f71bc9549e095cdeea0db31235318804b35703141a1cee34961e49403ec",
+        "chunks": 2
+    },
+    "data/documents/POL-011.txt": {
+        "hash": "b1ab02d76a7f2f9e042c38dbc9711f9d9242f15a88a291076b23fc721f36653c",
+        "chunks": 2
+    },
+    "data/documents/POL-012.csv": {
+        "hash": "dcbe527c5a8b5ef271d5b06cd054939c504b091b89c423634cb8eb77c7d47d47",
+        "chunks": 1
+    },
+    "data/documents/POL-012.docx": {
+        "hash": "b98d7d898665cce9ee280f3434e4680acac7995c2fc86d173c363e4fda9d9812",
+        "chunks": 1
+    },
+    "data/documents/POL-012.pdf": {
+        "hash": "27501ca7ebdf643eb2d3604d81057aab2a56b3c3e2fe6c4e7446a457c556516c",
+        "chunks": 2
+    },
+    "data/documents/POL-012.txt": {
+        "hash": "079c5a7ddbe4aa1f8697e66adc5b2dae74f02e91796b424b3c964558acd290fa",
+        "chunks": 2
+    },
+    "data/documents/POL-013.csv": {
+        "hash": "80aa9f786ec610a60e50a5a116ca2a00d834e9925df01c57c408e5c93b6d461a",
+        "chunks": 1
+    },
+    "data/documents/POL-013.docx": {
+        "hash": "e01d3b61f230f755596eb98902f0ea633a55e833a4a0850760a8c7594783b85a",
+        "chunks": 1
+    },
+    "data/documents/POL-013.pdf": {
+        "hash": "ae0f35189cc97d340e2c581e75b6f2f6d88c6e6e9868e54cba2e3633646dc117",
+        "chunks": 2
+    },
+    "data/documents/POL-013.txt": {
+        "hash": "902d39e146c85a53bb523916a103411b4ebba635c2ec87a4a715ffba104763a3",
+        "chunks": 2
+    },
+    "data/documents/sample_resume.txt": {
+        "hash": "f27cf87a03cb3ffe0a241b5cbe36e4aa8e2e98992cda1149b13ff53f77bfde0c",
+        "chunks": 1
+    }
+}

@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-005,Technical Support,Technology,Technical Support Team,Customers should provide an error description and relevant screenshots when reporting technical issues.,Critical technical incidents should receive an initial response within 1 hour.,Critical incidents must be escalated to the Engineering Lead.,First response target for critical incidents is 1 hour.,Active

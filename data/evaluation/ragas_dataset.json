@@ -1,0 +1,66 @@
+[
+    {
+        "user_input": "What programming skills does Arun have?",
+        "reference": "Arun knows Python, SQL, FastAPI, Pandas, Machine Learning, and Git.",
+        "response": "Arun has the following programming skills: Python, SQL, FastAPI, Pandas, Machine Learning, Git. [Source: data\\documents\\sample_resume.txt]",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "How many years of experience does Arun have?",
+        "reference": "Arun has 2 years of experience in software development.",
+        "response": "Arun has 2 years of experience. [Source: data\\documents\\sample_resume.txt]",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "What is Arun's educational qualification?",
+        "reference": "Arun has a Bachelor of Computer Science degree.",
+        "response": "Arun's educational qualification is Bachelor of Computer Science. [Source: data\\documents\\sample_resume.txt]",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "Which company did Arun work for?",
+        "reference": "Arun worked as a Python Developer at ABC Technologies.",
+        "response": "Arun worked for ABC Technologies. (Source: data\\documents\\sample_resume.txt)",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "What is Arun's email address?",
+        "reference": "Arun's email address is arun@example.com.",
+        "response": "Arun's email address is arun@example.com, as listed in the document (Source: data\\documents\\sample_resume.txt).",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "What programming language does Arun know?",
+        "reference": "Arun knows Python.",
+        "response": "According to the resume, Arun knows Python. This is listed under his Skills section and reflected in his Professional Summary, which identifies him as a \"Python Developer.\" \n\n[Source: data\\documents\\sample_resume.txt]",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "What is Arun's phone number?",
+        "reference": "The resume does not provide Arun's phone number.",
+        "response": "I don't have information on that.",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    },
+    {
+        "user_input": "What is Arun's current salary?",
+        "reference": "The resume does not provide Arun's current salary.",
+        "response": "I don't have information on that.",
+        "retrieved_contexts": [
+            "Name: Arun Kumar\n\nEmail: arun@example.com\n\nProfessional Summary:\nPython Developer with 2 years of experience in software development.\n\nSkills:\nPython, SQL, FastAPI, Pandas, Machine Learning, Git\n\nExperience:\nPython Developer at ABC Technologies.\nWorked from January 2024 to December 2025.\n\nEducation:\nBachelor of Computer Science.\n\nProjects:\n1. Customer Support Ticket Classification.\n2. Employee Management API.\n3. Machine Learning Prediction System."
+        ]
+    }
+]

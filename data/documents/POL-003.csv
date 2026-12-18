@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-003,Order Cancellation Policy,Sales Operations,Order Management Team,An order can be cancelled before it enters the shipping process.,Cancellation requests should be processed within 1 business day.,Orders already shipped must be handled by the Returns Team.,Cancellation processing target is 98 percent within SLA.,Active

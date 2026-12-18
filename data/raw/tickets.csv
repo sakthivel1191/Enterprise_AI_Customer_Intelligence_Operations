@@ -1,0 +1,21 @@
+ticket_id,customer_id,ticket_text,category,priority
+1,1,I cannot log in to my account,Account,High
+2,2,My payment was deducted twice,Billing,High
+3,3,My order has not arrived yet,Shipping,Medium
+4,4,I want to cancel my subscription,Cancellation,Medium
+5,5,The mobile application keeps crashing,Technical,High
+6,6,I need to update my email address,Account,Low
+7,7,I received an incorrect bill,Billing,High
+8,8,My delivery is delayed,Shipping,Medium
+9,9,Please cancel my recent order,Cancellation,Low
+10,10,My laptop is not connecting to WiFi,Technical,High
+11,11,I forgot my account password,Account,Medium
+12,12,I need a refund for my payment,Billing,High
+13,13,The package arrived damaged,Shipping,High
+14,14,I want to stop automatic renewal,Cancellation,Medium
+15,15,The website is showing an error,Technical,High
+16,16,How can I change my phone number,Account,Low
+17,17,My invoice contains an extra charge,Billing,Medium
+18,18,Where is my delivery package,Shipping,Low
+19,19,I want to terminate my subscription,Cancellation,High
+20,20,The application is running very slowly,Technical,Medium

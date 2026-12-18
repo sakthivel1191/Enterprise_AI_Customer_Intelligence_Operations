@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-004,Shipping and Delivery,Logistics,Delivery Operations,Standard delivery estimates are 3 to 7 business days.,A delayed shipment investigation should begin within 2 business days.,Missing shipments must be escalated to the Logistics Manager.,On-time delivery target is 95 percent.,Active

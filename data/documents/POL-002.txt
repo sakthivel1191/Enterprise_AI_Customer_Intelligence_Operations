@@ -1,0 +1,24 @@
+Document ID: POL-002
+
+Title: Customer Account Management
+
+Department: Customer Support
+
+Document Owner: Account Support Team
+
+Policy:
+Customers must verify their registered email address before account changes.
+
+Service Level Agreement:
+Account recovery requests should be reviewed within 4 business hours.
+
+Escalation Procedure:
+Suspected account takeover must be escalated to Security.
+
+Performance Metric:
+Account recovery success rate target is 90 percent.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

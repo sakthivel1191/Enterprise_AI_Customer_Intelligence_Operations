@@ -1,0 +1,24 @@
+Document ID: POL-007
+
+Title: Employee Onboarding
+
+Department: Human Resources
+
+Document Owner: HR Operations
+
+Policy:
+New employees must complete identity verification and required training.
+
+Service Level Agreement:
+Onboarding tasks should be completed within the first 5 business days.
+
+Escalation Procedure:
+Missing employment documents must be escalated to the HR Manager.
+
+Performance Metric:
+Onboarding completion target is 100 percent.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-002,Customer Account Management,Customer Support,Account Support Team,Customers must verify their registered email address before account changes.,Account recovery requests should be reviewed within 4 business hours.,Suspected account takeover must be escalated to Security.,Account recovery success rate target is 90 percent.,Active

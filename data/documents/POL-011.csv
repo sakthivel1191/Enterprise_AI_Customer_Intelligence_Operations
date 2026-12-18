@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-011,Payment Processing,Finance,Payment Operations,Payment discrepancies must be checked against the transaction reference and payment record.,Payment investigation requests should be reviewed within 2 business days.,Unresolved payment discrepancies must be escalated to the Finance Manager.,Payment reconciliation target is 99 percent.,Active

@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-006,Customer Data Privacy,Security,Data Protection Team,Customer personal information must only be accessed for approved business purposes.,Reported privacy incidents must be acknowledged within 1 business day.,Suspected data breaches must be escalated immediately to the Security Manager.,All confirmed privacy incidents must have an audit record.,Active

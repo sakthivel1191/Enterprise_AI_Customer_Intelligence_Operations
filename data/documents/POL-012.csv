@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-012,Product Returns,Warehouse,Returns Management Team,Returned products must be inspected before a replacement or refund is approved.,Returned products should be inspected within 3 business days of receipt.,Damaged or missing return items must be escalated to Warehouse Management.,Return inspection target is 95 percent within SLA.,Active

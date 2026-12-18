@@ -1,0 +1,32 @@
+[
+    {
+        "session_id": "test-agent-001",
+        "content": "# Sales Performance Summary\n\n## Overall Performance\n- **Total Customers:** 20\n- **Total Sales:** 20 transactions\n- **Total Revenue:** $579,500\n- **Average Sale Value:** $28,975\n\n## Revenue by Product\n| Product | Revenue | % of Total |\n|---------|---------|-----------|\n| Laptop | $289,000 | ~49.9% |\n| Tablet | $133,500 | ~23.0% |\n| Mobile | $128,000 | ~22.1% |\n| Headphones | $29,000 | ~5.0% |\n\n## Key Observations\n- **Laptops dominate revenue**, contributing nearly half of total sales at $289,000.\n- **Tablets and Mobiles** are nearly equal contributors (~$128K–$134K each), together making up about 45% of revenue.\n- **Headphones** account for the smallest share at just $29,000 (5%).\n- **Churn note:** Of the 20 customers, 8 have churned — a 40% churn rate — which may be worth investigating alongside these sales figures.\n\nWould you like me to dig deeper into any area, such as customer details, churn analysis, or support ticket trends?",
+        "category": "general",
+        "created_at": "2026-12-18T05:51:52.537939+00:00"
+    },
+    {
+        "session_id": "test-agent-001",
+        "content": "# Sales Performance Summary\n\n## Overall Performance\n| Metric | Value |\n|--------|-------|\n| Total Customers | 20 |\n| Total Sales Transactions | 20 |\n| Total Revenue | $579,500 |\n| Average Sale Value | $28,975 |\n\n## Revenue by Product\n| Product | Revenue | % of Total |\n|---------|---------|-----------|\n| Laptop | $289,000 | ~49.9% |\n| Tablet | $133,500 | ~23.0% |\n| Mobile | $128,000 | ~22.1% |\n| Headphones | $29,000 | ~5.0% |\n\n## Key Observations\n- **Laptops dominate revenue**, contributing nearly half of total sales at $289,000 (~50%).\n- **Tablets and Mobiles** are close competitors (~$128K–$134K each), together accounting for about 45% of revenue.\n- **Headphones** represent the smallest product category at $29,000 (5% of total revenue).\n\nA related company policy document (POL-008) notes that monthly sales conversion targets are set at 20 percent, and sales opportunities should be recorded in the CRM with an owner and expected closing date.\n\nWould you like a deeper dive into any specific area — such as customer-level details, churn analysis, or support ticket trends?",
+        "category": "general",
+        "created_at": "2026-12-18T05:58:18.516813+00:00"
+    },
+    {
+        "session_id": "72091be0-9249-463a-8cdd-59fc72ab1e07",
+        "content": "**Sales & Customer Summary**\n\n| Metric | Value |\n|--------|-------|\n| **Total Customers** | 20 |\n| **Total Sales (orders)** | 20 |\n| **Total Revenue** | $579,500.00 |\n| **Best‑Selling Product (by revenue)** | **Laptop** – $289,000.00 |\n\n**Evidence**  \nThe `get_sales_summary` call returned the following product‑level revenue breakdown:\n\n- Headphones: $29,000  \n- Laptop: $289,000  \n- Mobile: $128,000  \n- Tablet: $133,500  \n\nThe Laptop category has the highest revenue, making it the best‑selling product in terms of sales value.",
+        "category": "general",
+        "created_at": "2026-12-18T07:01:44.219966+00:00"
+    },
+    {
+        "session_id": "session-001",
+        "content": "**Company Knowledge Base Contents**\n\nThe knowledge base contains **operational policy documents** (POL series) covering:\n- **POL-006**: Customer Data Privacy (Security/Data Protection)\n- **POL-007**: HR Onboarding procedures\n- **POL-010**: Procurement Management (Vendor compliance)\n- **POL-011**: Finance Payment Reconciliation\n- **POL-013**: Service Availability & SLA (Technology/Infrastructure)\n\nThese documents define policies, SLAs, escalation procedures, and performance metrics for various departments.\n\n---\n\n**Sales Summary**\n\n| Metric | Value |\n|--------|-------|\n| **Total Customers** | 20 |\n| **Total Sales Transactions** | 20 |\n| **Total Revenue** | **$579,500** |\n\n**Product Revenue Breakdown**\n- **Laptop**: $289,000 ← **Best-selling product**\n- Tablet: $133,500\n- Mobile: $128,000\n- Headphones: $29,000\n\nThe **Laptop** is the top revenue-generating product, contributing roughly 50% of total revenue.",
+        "category": "general",
+        "created_at": "2026-12-18T07:13:07.522202+00:00"
+    },
+    {
+        "session_id": "session-001",
+        "content": "**Sales Summary**\n\n| Metric | Value |\n|--------|-------|\n| **Total Customers** | 20 |\n| **Total Sales Transactions** | 20 |\n| **Total Revenue** | **$579,500** |\n\n**Product Revenue Breakdown**\n- **Laptop**: $289,000 ← **Best‑selling product**  \n- Tablet: $133,500  \n- Mobile: $128,000  \n- Headphones: $29,000  \n\nThe **Laptop** is the top revenue‑generating product, contributing roughly 50 % of total revenue.",
+        "category": "general",
+        "created_at": "2026-12-18T07:17:34.923573+00:00"
+    }
+]

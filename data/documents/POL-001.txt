@@ -1,0 +1,24 @@
+Document ID: POL-001
+
+Title: Customer Refund Policy
+
+Department: Finance
+
+Document Owner: Finance Operations
+
+Policy:
+Customers can request a refund within 30 calendar days of purchase.
+
+Service Level Agreement:
+Refund requests must be reviewed within 3 business days.
+
+Escalation Procedure:
+Unresolved refund disputes must be escalated to the Finance Manager.
+
+Performance Metric:
+Refund processing target is 95 percent within the defined SLA.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

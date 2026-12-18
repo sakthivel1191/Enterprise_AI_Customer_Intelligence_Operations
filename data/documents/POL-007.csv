@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-007,Employee Onboarding,Human Resources,HR Operations,New employees must complete identity verification and required training.,Onboarding tasks should be completed within the first 5 business days.,Missing employment documents must be escalated to the HR Manager.,Onboarding completion target is 100 percent.,Active

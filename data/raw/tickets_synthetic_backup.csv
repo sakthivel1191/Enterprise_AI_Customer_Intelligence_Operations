@@ -1,0 +1,76 @@
+ticket_id,customer_id,ticket_text,category,priority
+1001,2001,I am locked out of my account and cannot access my business dashboard.,Account,High
+1002,2002,Someone changed my account password without my permission.,Account,High
+1003,2003,My account was suspended unexpectedly and I need urgent access.,Account,High
+1004,2004,I cannot sign in even after resetting my password.,Account,High
+1005,2005,My account verification keeps failing and I cannot access my records.,Account,High
+1006,2006,I forgot my password and the reset email has not arrived.,Account,Medium
+1007,2007,I need help recovering access to my old account.,Account,Medium
+1008,2008,My account login keeps asking for verification.,Account,Medium
+1009,2009,I cannot update my account profile information.,Account,Medium
+1010,2010,The account settings page is not saving my changes.,Account,Medium
+1011,2011,How can I change the email address linked to my account?,Account,Low
+1012,2012,I would like to update my registered phone number.,Account,Low
+1013,2013,Please explain how to change my profile picture.,Account,Low
+1014,2014,Where can I find my account preferences?,Account,Low
+1015,2015,I want to update my contact information.,Account,Low
+1016,2016,My card was charged twice for the same transaction.,Billing,High
+1017,2017,I was charged an incorrect amount and need an urgent refund.,Billing,High
+1018,2018,My payment was deducted but the order still shows unpaid.,Billing,High
+1019,2019,There is an unauthorized charge on my latest invoice.,Billing,High
+1020,2020,I paid the invoice but my account still shows an outstanding balance.,Billing,High
+1021,2021,My latest invoice includes an unexpected additional fee.,Billing,Medium
+1022,2022,I need an update about my pending refund request.,Billing,Medium
+1023,2023,The billing statement shows an incorrect subscription amount.,Billing,Medium
+1024,2024,My payment receipt has not been generated.,Billing,Medium
+1025,2025,I cannot understand the charges listed on my monthly bill.,Billing,Medium
+1026,2026,Where can I download my previous invoices?,Billing,Low
+1027,2027,Can you explain the payment methods available?,Billing,Low
+1028,2028,I would like to change my billing address.,Billing,Low
+1029,2029,When will my next monthly invoice be generated?,Billing,Low
+1030,2030,Please explain how automatic billing works.,Billing,Low
+1031,2031,My package is marked delivered but I never received it.,Shipping,High
+1032,2032,My shipment contains damaged products and needs urgent attention.,Shipping,High
+1033,2033,The delivery address was changed without my permission.,Shipping,High
+1034,2034,My order is missing and the delivery status has not updated.,Shipping,High
+1035,2035,The courier lost my package and I need assistance.,Shipping,High
+1036,2036,My order delivery is delayed beyond the expected date.,Shipping,Medium
+1037,2037,The tracking information has not changed for several days.,Shipping,Medium
+1038,2038,I received only part of my shipment.,Shipping,Medium
+1039,2039,My package is still being processed for dispatch.,Shipping,Medium
+1040,2040,Can you investigate why my delivery is taking so long?,Shipping,Medium
+1041,2041,How can I track my current order?,Shipping,Low
+1042,2042,Can I update my delivery instructions?,Shipping,Low
+1043,2043,What are your standard shipping times?,Shipping,Low
+1044,2044,Can you confirm the expected delivery date?,Shipping,Low
+1045,2045,I would like to know whether weekend delivery is available.,Shipping,Low
+1046,2046,I cancelled my subscription but I am still being charged.,Cancellation,High
+1047,2047,Please urgently stop the renewal of my subscription.,Cancellation,High
+1048,2048,I requested cancellation but my account remains active.,Cancellation,High
+1049,2049,I need immediate cancellation before another payment is taken.,Cancellation,High
+1050,2050,My cancellation request has not been processed.,Cancellation,High
+1051,2051,I want to cancel my current subscription plan.,Cancellation,Medium
+1052,2052,Please explain the steps required to terminate my membership.,Cancellation,Medium
+1053,2053,I would like to cancel an order that has not shipped.,Cancellation,Medium
+1054,2054,How long does subscription cancellation take?,Cancellation,Medium
+1055,2055,I submitted a cancellation request and need an update.,Cancellation,Medium
+1056,2056,Where can I find the subscription cancellation option?,Cancellation,Low
+1057,2057,Can I cancel my plan before the next billing cycle?,Cancellation,Low
+1058,2058,Please explain your cancellation policy.,Cancellation,Low
+1059,2059,I would like information about ending my membership.,Cancellation,Low
+1060,2060,Can I stop automatic renewal from my profile?,Cancellation,Low
+1061,2061,The application crashes every time I try to open it.,Technical,High
+1062,2062,Our business dashboard is unavailable and blocks all work.,Technical,High
+1063,2063,I cannot complete transactions because the website keeps failing.,Technical,High
+1064,2064,The application displays a server error on every login attempt.,Technical,High
+1065,2065,The system is completely unresponsive after the latest update.,Technical,High
+1066,2066,The mobile application has become very slow.,Technical,Medium
+1067,2067,I cannot upload documents through the website.,Technical,Medium
+1068,2068,The search function returns an error for valid queries.,Technical,Medium
+1069,2069,Some dashboard pages are not loading correctly.,Technical,Medium
+1070,2070,The application disconnects frequently during use.,Technical,Medium
+1071,2071,How can I update the application to the latest version?,Technical,Low
+1072,2072,Where can I find instructions for using the dashboard?,Technical,Low
+1073,2073,The website layout looks different on my browser.,Technical,Low
+1074,2074,Can you explain how to clear the application cache?,Technical,Low
+1075,2075,I need help changing my application display settings.,Technical,Low

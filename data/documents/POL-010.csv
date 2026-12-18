@@ -1,0 +1,2 @@
+document_id,title,department,owner,policy,sla,escalation,metric,status
+POL-010,Vendor Management,Procurement,Vendor Operations,Vendors must complete approval and compliance checks before receiving purchase orders.,Vendor onboarding reviews should be completed within 5 business days.,Compliance failures must be escalated to Procurement Management.,All active vendors must have a completed compliance record.,Active

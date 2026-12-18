@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What programming skills does Arun have?",
+    "reference_answer": "Arun knows Python, SQL, FastAPI, Pandas, Machine Learning, and Git."
+  },
+  {
+    "question": "How many years of experience does Arun have?",
+    "reference_answer": "Arun has 2 years of experience in software development."
+  },
+  {
+    "question": "What is Arun's educational qualification?",
+    "reference_answer": "Arun has a Bachelor of Computer Science degree."
+  },
+  {
+    "question": "Which company did Arun work for?",
+    "reference_answer": "Arun worked as a Python Developer at ABC Technologies."
+  },
+  {
+    "question": "What is Arun's email address?",
+    "reference_answer": "Arun's email address is arun@example.com."
+  },
+  {
+    "question": "What programming language does Arun know?",
+    "reference_answer": "Arun knows Python."
+  },
+  {
+    "question": "What is Arun's phone number?",
+    "reference_answer": "The resume does not provide Arun's phone number."
+  },
+  {
+    "question": "What is Arun's current salary?",
+    "reference_answer": "The resume does not provide Arun's current salary."
+  },
+  {
+    "question": "How long do customers have to request a refund after purchase?",
+    "reference_answer": "Customers can request a refund within 30 calendar days of purchase."
+  },
+  {
+    "question": "How quickly must a critical technical incident receive an initial response?",
+    "reference_answer": "Critical technical incidents should receive an initial response within 1 hour."
+  },
+  {
+    "question": "What is the standard delivery estimate for customer orders?",
+    "reference_answer": "Standard delivery estimates are 3 to 7 business days."
+  },
+  {
+    "question": "How should suspected customer data breaches be escalated?",
+    "reference_answer": "Suspected data breaches must be escalated immediately to the Security Manager."
+  },
+  {
+    "question": "What is the cancellation rule for orders that have already entered the shipping process?",
+    "reference_answer": "An order can be cancelled before it enters the shipping process. Orders already shipped must be handled by the Returns Team."
+  },
+  {
+    "question": "What is the target monthly service availability?",
+    "reference_answer": "The monthly service availability target is 99.9 percent."
+  },
+  {
+    "question": "How quickly should account recovery requests be reviewed?",
+    "reference_answer": "Account recovery requests should be reviewed within 4 business hours."
+  },
+  {
+    "question": "What is the escalation procedure for unresolved payment discrepancies?",
+    "reference_answer": "Unresolved payment discrepancies must be escalated to the Finance Manager."
+  },
+  {
+    "question": "What must new employees complete during onboarding?",
+    "reference_answer": "New employees must complete identity verification and required training."
+  },
+  {
+    "question": "What is the monthly sales conversion target?",
+    "reference_answer": "The monthly sales conversion target is 20 percent."
+  },
+  {
+    "question": "What should happen when a high-priority customer complaint remains unresolved?",
+    "reference_answer": "Unresolved high-priority complaints must be escalated to the Support Manager."
+  },
+  {
+    "question": "What checks must vendors complete before receiving purchase orders?",
+    "reference_answer": "Vendors must complete approval and compliance checks before receiving purchase orders."
+  }
+]

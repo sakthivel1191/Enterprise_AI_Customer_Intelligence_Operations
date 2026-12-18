@@ -1,0 +1,24 @@
+Document ID: POL-003
+
+Title: Order Cancellation Policy
+
+Department: Sales Operations
+
+Document Owner: Order Management Team
+
+Policy:
+An order can be cancelled before it enters the shipping process.
+
+Service Level Agreement:
+Cancellation requests should be processed within 1 business day.
+
+Escalation Procedure:
+Orders already shipped must be handled by the Returns Team.
+
+Performance Metric:
+Cancellation processing target is 98 percent within SLA.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

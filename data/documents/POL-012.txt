@@ -1,0 +1,24 @@
+Document ID: POL-012
+
+Title: Product Returns
+
+Department: Warehouse
+
+Document Owner: Returns Management Team
+
+Policy:
+Returned products must be inspected before a replacement or refund is approved.
+
+Service Level Agreement:
+Returned products should be inspected within 3 business days of receipt.
+
+Escalation Procedure:
+Damaged or missing return items must be escalated to Warehouse Management.
+
+Performance Metric:
+Return inspection target is 95 percent within SLA.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

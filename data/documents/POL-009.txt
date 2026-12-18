@@ -1,0 +1,24 @@
+Document ID: POL-009
+
+Title: Customer Complaint Handling
+
+Department: Customer Support
+
+Document Owner: Customer Experience Team
+
+Policy:
+Every customer complaint must receive a ticket number and assigned priority.
+
+Service Level Agreement:
+High-priority complaints should receive an initial response within 2 hours.
+
+Escalation Procedure:
+Unresolved high-priority complaints must be escalated to the Support Manager.
+
+Performance Metric:
+Customer complaint resolution target is 90 percent within SLA.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

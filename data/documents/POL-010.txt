@@ -1,0 +1,24 @@
+Document ID: POL-010
+
+Title: Vendor Management
+
+Department: Procurement
+
+Document Owner: Vendor Operations
+
+Policy:
+Vendors must complete approval and compliance checks before receiving purchase orders.
+
+Service Level Agreement:
+Vendor onboarding reviews should be completed within 5 business days.
+
+Escalation Procedure:
+Compliance failures must be escalated to Procurement Management.
+
+Performance Metric:
+All active vendors must have a completed compliance record.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

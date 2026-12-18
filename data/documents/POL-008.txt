@@ -1,0 +1,24 @@
+Document ID: POL-008
+
+Title: Sales Performance
+
+Department: Sales
+
+Document Owner: Sales Management
+
+Policy:
+Sales opportunities must be recorded in the CRM with an owner and expected closing date.
+
+Service Level Agreement:
+New sales opportunities should be updated within 1 business day.
+
+Escalation Procedure:
+High-value opportunities without an owner must be escalated to the Sales Manager.
+
+Performance Metric:
+Monthly sales conversion target is 20 percent.
+
+Document Status: Active
+
+This document is part of the Enterprise AI Customer Intelligence
+and Operations knowledge base.

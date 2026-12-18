@@ -1,0 +1,127 @@
+[
+    {
+        "user_input": "How many days does a customer have to request a refund?",
+        "reference": "Customers can request a refund within 30 calendar days of purchase.",
+        "expected_source": "POL-001"
+    },
+    {
+        "user_input": "How quickly should refund requests be reviewed?",
+        "reference": "Refund requests must be reviewed within 3 business days.",
+        "expected_source": "POL-001"
+    },
+    {
+        "user_input": "Who handles unresolved refund disputes?",
+        "reference": "Unresolved refund disputes must be escalated to the Finance Manager.",
+        "expected_source": "POL-001"
+    },
+    {
+        "user_input": "What verification is required before changing a customer account?",
+        "reference": "Customers must verify their registered email address before account changes.",
+        "expected_source": "POL-002"
+    },
+    {
+        "user_input": "What should happen when an account takeover is suspected?",
+        "reference": "Suspected account takeover must be escalated to Security.",
+        "expected_source": "POL-002"
+    },
+    {
+        "user_input": "When can an order be cancelled?",
+        "reference": "An order can be cancelled before it enters the shipping process.",
+        "expected_source": "POL-003"
+    },
+    {
+        "user_input": "How long does standard delivery take?",
+        "reference": "Standard delivery estimates are 3 to 7 business days.",
+        "expected_source": "POL-004"
+    },
+    {
+        "user_input": "Who handles missing shipments?",
+        "reference": "Missing shipments must be escalated to the Logistics Manager.",
+        "expected_source": "POL-004"
+    },
+    {
+        "user_input": "What is the initial response target for critical technical incidents?",
+        "reference": "Critical technical incidents should receive an initial response within 1 hour.",
+        "expected_source": "POL-005"
+    },
+    {
+        "user_input": "Who should receive critical technical incident escalations?",
+        "reference": "Critical incidents must be escalated to the Engineering Lead.",
+        "expected_source": "POL-005"
+    },
+    {
+        "user_input": "When may employees access customer personal information?",
+        "reference": "Customer personal information must only be accessed for approved business purposes.",
+        "expected_source": "POL-006"
+    },
+    {
+        "user_input": "What should happen after a suspected data breach?",
+        "reference": "Suspected data breaches must be escalated immediately to the Security Manager.",
+        "expected_source": "POL-006"
+    },
+    {
+        "user_input": "What must new employees complete during onboarding?",
+        "reference": "New employees must complete identity verification and required training.",
+        "expected_source": "POL-007"
+    },
+    {
+        "user_input": "How soon should onboarding tasks be completed?",
+        "reference": "Onboarding tasks should be completed within the first 5 business days.",
+        "expected_source": "POL-007"
+    },
+    {
+        "user_input": "What information must be recorded for a sales opportunity?",
+        "reference": "Sales opportunities must be recorded in the CRM with an owner and expected closing date.",
+        "expected_source": "POL-008"
+    },
+    {
+        "user_input": "What is the monthly sales conversion target?",
+        "reference": "The monthly sales conversion target is 20 percent.",
+        "expected_source": "POL-008"
+    },
+    {
+        "user_input": "What must happen when a customer submits a complaint?",
+        "reference": "Every customer complaint must receive a ticket number and assigned priority.",
+        "expected_source": "POL-009"
+    },
+    {
+        "user_input": "What is the response target for high-priority complaints?",
+        "reference": "High-priority complaints should receive an initial response within 2 hours.",
+        "expected_source": "POL-009"
+    },
+    {
+        "user_input": "What checks must vendors complete before receiving purchase orders?",
+        "reference": "Vendors must complete approval and compliance checks before receiving purchase orders.",
+        "expected_source": "POL-010"
+    },
+    {
+        "user_input": "How quickly should vendor onboarding reviews be completed?",
+        "reference": "Vendor onboarding reviews should be completed within 5 business days.",
+        "expected_source": "POL-010"
+    },
+    {
+        "user_input": "What information should be checked when investigating a payment discrepancy?",
+        "reference": "Payment discrepancies must be checked against the transaction reference and payment record.",
+        "expected_source": "POL-011"
+    },
+    {
+        "user_input": "What must happen before a returned product is refunded or replaced?",
+        "reference": "Returned products must be inspected before a replacement or refund is approved.",
+        "expected_source": "POL-012"
+    },
+    {
+        "user_input": "How soon should returned products be inspected?",
+        "reference": "Returned products should be inspected within 3 business days of receipt.",
+        "expected_source": "POL-012"
+    },
+    {
+        "user_input": "What is the monthly service availability target?",
+        "reference": "The monthly service availability target is 99.9 percent.",
+        "expected_source": "POL-013"
+    },
+    {
+        "user_input": "What should happen during a major production service outage?",
+        "reference": "Major outages must be escalated to the Infrastructure Manager.",
+        "expected_source": "POL-013"
+    }
+]
