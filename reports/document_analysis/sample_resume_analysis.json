@@ -1,0 +1,54 @@
+{
+    "document_name": "sample_resume.txt",
+    "extracted_information": {
+        "candidate_name": "Arun Kumar",
+        "email": "arun@example.com",
+        "skills": [
+            "Python",
+            "SQL",
+            "FastAPI",
+            "Pandas",
+            "Machine Learning",
+            "Git"
+        ],
+        "years_of_experience": 2.0,
+        "education": [
+            "Bachelor of Computer Science"
+        ],
+        "strengths": [],
+        "gaps": [
+            "detailed job responsibilities",
+            "project descriptions",
+            "certifications",
+            "work location",
+            "salary expectations"
+        ]
+    },
+    "evaluation": {
+        "candidate_name": "Arun Kumar",
+        "skill_match_percentage": 71.43,
+        "experience_match_percentage": 66.67,
+        "suitability_score": 70.0,
+        "matching_skills": [
+            "python",
+            "sql",
+            "fastapi",
+            "machine learning",
+            "git"
+        ],
+        "missing_skills": [
+            "django",
+            "docker"
+        ],
+        "required_experience": 3,
+        "candidate_experience": 2.0,
+        "strengths": [],
+        "gaps": [
+            "detailed job responsibilities",
+            "project descriptions",
+            "certifications",
+            "work location",
+            "salary expectations"
+        ]
+    }
+}

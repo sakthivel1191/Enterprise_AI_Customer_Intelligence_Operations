@@ -1,0 +1,174 @@
+{
+    "model": "distilbert/distilbert-base-uncased",
+    "dataset": {
+        "total_records": 320,
+        "original_records": 20,
+        "synthetic_records": 300,
+        "train_records": 224,
+        "validation_records": 48,
+        "test_records": 48
+    },
+    "category_classification": {
+        "task": "ticket_category_classification",
+        "model": "distilbert/distilbert-base-uncased",
+        "best_validation_macro_f1": 0.9155555555555555,
+        "test_accuracy": 0.9583333333333334,
+        "test_macro_f1": 0.9577777777777777,
+        "test_precision_macro": 0.9636363636363636,
+        "test_recall_macro": 0.96,
+        "classification_report": {
+            "Account": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 10.0
+            },
+            "Billing": {
+                "precision": 0.8181818181818182,
+                "recall": 1.0,
+                "f1-score": 0.9,
+                "support": 9.0
+            },
+            "Cancellation": {
+                "precision": 1.0,
+                "recall": 0.8,
+                "f1-score": 0.8888888888888888,
+                "support": 10.0
+            },
+            "Shipping": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 10.0
+            },
+            "Technical": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1-score": 1.0,
+                "support": 9.0
+            },
+            "accuracy": 0.9583333333333334,
+            "macro avg": {
+                "precision": 0.9636363636363636,
+                "recall": 0.96,
+                "f1-score": 0.9577777777777777,
+                "support": 48.0
+            },
+            "weighted avg": {
+                "precision": 0.9659090909090908,
+                "recall": 0.9583333333333334,
+                "f1-score": 0.9581018518518519,
+                "support": 48.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                10,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                9,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                2,
+                8,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                10,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                0,
+                9
+            ]
+        ],
+        "classes": [
+            "Account",
+            "Billing",
+            "Cancellation",
+            "Shipping",
+            "Technical"
+        ]
+    },
+    "priority_classification": {
+        "task": "ticket_priority_classification",
+        "model": "distilbert/distilbert-base-uncased",
+        "best_validation_macro_f1": 0.8862679955703211,
+        "test_accuracy": 0.8125,
+        "test_macro_f1": 0.7970653907496014,
+        "test_precision_macro": 0.8147525676937443,
+        "test_recall_macro": 0.8040032679738562,
+        "classification_report": {
+            "High": {
+                "precision": 0.8823529411764706,
+                "recall": 0.9375,
+                "f1-score": 0.9090909090909091,
+                "support": 16.0
+            },
+            "Low": {
+                "precision": 0.7619047619047619,
+                "recall": 0.9411764705882353,
+                "f1-score": 0.8421052631578947,
+                "support": 17.0
+            },
+            "Medium": {
+                "precision": 0.8,
+                "recall": 0.5333333333333333,
+                "f1-score": 0.64,
+                "support": 15.0
+            },
+            "accuracy": 0.8125,
+            "macro avg": {
+                "precision": 0.8147525676937443,
+                "recall": 0.8040032679738562,
+                "f1-score": 0.7970653907496014,
+                "support": 48.0
+            },
+            "weighted avg": {
+                "precision": 0.8139589169000935,
+                "recall": 0.8125,
+                "f1-score": 0.8012759170653907,
+                "support": 48.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                15,
+                0,
+                1
+            ],
+            [
+                0,
+                16,
+                1
+            ],
+            [
+                2,
+                5,
+                8
+            ]
+        ],
+        "classes": [
+            "High",
+            "Low",
+            "Medium"
+        ]
+    },
+    "evaluation_note": "Evaluation uses a combined dataset containing original and template-generated synthetic tickets. Results are preliminary and do not establish real-world performance."
+}

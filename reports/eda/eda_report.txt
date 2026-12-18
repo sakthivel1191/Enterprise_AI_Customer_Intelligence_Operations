@@ -1,0 +1,49 @@
+ENTERPRISE AI PLATFORM - EDA REPORT
+=============================================
+
+DATASET INFORMATION
+-------------------------
+Customers: (20, 9)
+Sales: (20, 6)
+Tickets: (20, 5)
+
+CUSTOMER AND SALES SUMMARY
+------------------------------
+total_customers: 20
+total_sales: 20
+total_tickets: 20
+churned_customers: 8
+average_customer_age: 33.15
+total_revenue: 579500.0
+
+REVENUE BY PRODUCT
+-------------------------
+product
+Laptop        289000
+Tablet        133500
+Mobile        128000
+Headphones     29000
+
+TICKET CATEGORY DISTRIBUTION
+------------------------------
+category
+Account         4
+Billing         4
+Shipping        4
+Cancellation    4
+Technical       4
+
+TICKET PRIORITY DISTRIBUTION
+------------------------------
+priority
+High      9
+Medium    7
+Low       4
+
+GENERATED CHARTS
+--------------------
+monthly_revenue.png
+product_revenue.png
+customer_age.png
+tenure_charges.png
+ticket_categories.png

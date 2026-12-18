@@ -1,0 +1,98 @@
+[
+    {
+        "user_input": "What programming skills does Arun have?",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": 0.9903024332025593,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "evaluation_complete": false,
+        "reference": "Arun knows Python, SQL, FastAPI, Pandas, Machine Learning, and Git."
+    },
+    {
+        "user_input": "How many years of experience does Arun have?",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9999999999999031,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0,
+        "evaluation_complete": true,
+        "reference": "Arun has 2 years of experience in software development."
+    },
+    {
+        "user_input": "What is Arun's educational qualification?",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": 0.9999999999,
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Provider returned error",
+        "evaluation_complete": false,
+        "reference": "Arun has a Bachelor of Computer Science degree."
+    },
+    {
+        "user_input": "Which company did Arun work for?",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": null,
+        "context_precision_error": "Error code: 429 - Provider returned error",
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Provider returned error",
+        "evaluation_complete": false,
+        "reference": "Arun worked as a Python Developer at ABC Technologies."
+    },
+    {
+        "user_input": "What is Arun's email address?",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": null,
+        "context_precision_error": "Error code: 429 - Provider returned error",
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Provider returned error",
+        "evaluation_complete": false,
+        "reference": "Arun's email address is arun@example.com."
+    },
+    {
+        "user_input": "What programming language does Arun know?",
+        "evaluation_complete": false,
+        "reference": "Arun knows Python.",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": null,
+        "context_precision_error": "Error code: 429 - Provider returned error",
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Provider returned error"
+    },
+    {
+        "user_input": "What is Arun's phone number?",
+        "evaluation_complete": false,
+        "reference": "The resume does not provide Arun's phone number.",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": null,
+        "context_precision_error": "Error code: 429 - Provider returned error",
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Provider returned error"
+    },
+    {
+        "user_input": "What is Arun's current salary?",
+        "evaluation_complete": false,
+        "reference": "The resume does not provide Arun's current salary.",
+        "faithfulness": null,
+        "faithfulness_error": "Error code: 429 - Provider returned error",
+        "answer_relevancy": null,
+        "answer_relevancy_error": "Error code: 429 - Provider returned error",
+        "context_precision": null,
+        "context_precision_error": "Error code: 429 - Provider returned error",
+        "context_recall": null,
+        "context_recall_error": "Error code: 429 - Rate limit exceeded: free-models-per-min. "
+    }
+]

@@ -1,0 +1,111 @@
+{
+    "total_questions": 8,
+    "completed": 8,
+    "failed": 0,
+    "results": [
+        {
+            "question": "What programming skills does Arun have?",
+            "expected_answer": "Arun has Python, SQL, FastAPI, Pandas, Machine Learning, and Git skills.",
+            "generated_answer": "Arun has programming skills in Python, SQL, FastAPI, Pandas, Machine Learning, and Git. [Source: data\\documents\\sample_resume.txt]",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 5.757721900939941
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "How many years of experience does Arun have?",
+            "expected_answer": "Arun has 2 years of experience.",
+            "generated_answer": "Arun has 2 years of experience, as stated in the Professional Summary: \"Python Developer with 2 years of experience in software development.\" [Source: data\\documents\\sample_resume.txt]",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 4.849730491638184
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "What is Arun's educational qualification?",
+            "expected_answer": "Arun has a Bachelor of Computer Science degree.",
+            "generated_answer": "Arun Kumar’s educational qualification is a **Bachelor of Computer Science**【Source: data\\documents\\sample_resume.txt】.",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 0.3778785169124603
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "Which company did Arun work for?",
+            "expected_answer": "Arun worked at ABC Technologies.",
+            "generated_answer": "Arun worked for ABC Technologies. [Source: data\\documents\\sample_resume.txt]",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 2.207355499267578
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "What is Arun's email address?",
+            "expected_answer": "Arun's email address is arun@example.com.",
+            "generated_answer": "Arun's email address is **arun@example.com** (as listed in the resume under “Email” for Name: Arun Kumar)【Source: data\\documents\\sample_resume.txt】.",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 1.7548019886016846
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "What programming language does Arun know?",
+            "expected_answer": "Arun knows Python.",
+            "generated_answer": "Arun knows Python. [Source: data\\documents\\sample_resume.txt]",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": 2.2010135650634766
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "What is Arun's phone number?",
+            "expected_answer": "I don't have information on that.",
+            "generated_answer": "I don't have information on that.",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": -5.937671184539795
+                }
+            ],
+            "status": "completed"
+        },
+        {
+            "question": "What is Arun's current salary?",
+            "expected_answer": "I don't have information on that.",
+            "generated_answer": "I don't have information on that.",
+            "sources": [
+                {
+                    "source": "data\\documents\\sample_resume.txt",
+                    "page": null,
+                    "rerank_score": -6.2906928062438965
+                }
+            ],
+            "status": "completed"
+        }
+    ]
+}

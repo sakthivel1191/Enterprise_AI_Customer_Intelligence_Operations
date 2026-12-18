@@ -1,0 +1,28 @@
+{
+    "generated_at": "2026-12-18T05:51:47.004592+00:00",
+    "customer_summary": {
+        "total_customers": 20,
+        "churned_customers": 8,
+        "churn_rate": 40.0
+    },
+    "sales_summary": {
+        "total_sales": 20,
+        "total_revenue": 579500.0,
+        "average_sale_value": 28975.0
+    },
+    "ticket_summary": {
+        "total_tickets": 20,
+        "category_distribution": {
+            "Account": 4,
+            "Billing": 4,
+            "Shipping": 4,
+            "Cancellation": 4,
+            "Technical": 4
+        },
+        "priority_distribution": {
+            "High": 9,
+            "Medium": 7,
+            "Low": 4
+        }
+    }
+}

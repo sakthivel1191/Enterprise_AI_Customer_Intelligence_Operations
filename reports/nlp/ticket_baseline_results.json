@@ -1,0 +1,241 @@
+{
+    "dataset": {
+        "total_records": 320,
+        "original_records": 20,
+        "synthetic_records": 300,
+        "train_records": 224,
+        "validation_records": 48,
+        "test_records": 48
+    },
+    "category": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7580158836990174,
+        "classification_report": "              precision    recall  f1-score   support\n\n     Account       1.00      0.90      0.95        10\n     Billing       0.45      0.56      0.50         9\nCancellation       0.62      0.80      0.70        10\n    Shipping       0.86      0.60      0.71        10\n   Technical       1.00      0.89      0.94         9\n\n    accuracy                           0.75        48\n   macro avg       0.79      0.75      0.76        48\nweighted avg       0.79      0.75      0.76        48\n",
+        "confusion_matrix": [
+            [
+                9,
+                1,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                5,
+                3,
+                1,
+                0
+            ],
+            [
+                0,
+                2,
+                8,
+                0,
+                0
+            ],
+            [
+                0,
+                3,
+                1,
+                6,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                0,
+                8
+            ]
+        ],
+        "classes": [
+            "Account",
+            "Billing",
+            "Cancellation",
+            "Shipping",
+            "Technical"
+        ]
+    },
+    "priority": {
+        "accuracy": 0.75,
+        "macro_f1": 0.7368289948935111,
+        "classification_report": "              precision    recall  f1-score   support\n\n        High       0.80      0.75      0.77        16\n         Low       0.80      0.94      0.86        17\n      Medium       0.62      0.53      0.57        15\n\n    accuracy                           0.75        48\n   macro avg       0.74      0.74      0.74        48\nweighted avg       0.74      0.75      0.74        48\n",
+        "confusion_matrix": [
+            [
+                12,
+                0,
+                4
+            ],
+            [
+                0,
+                16,
+                1
+            ],
+            [
+                3,
+                4,
+                8
+            ]
+        ],
+        "classes": [
+            "High",
+            "Low",
+            "Medium"
+        ],
+        "selected_configuration": {
+            "ngram_range": [
+                1,
+                2
+            ],
+            "C": 1.0,
+            "class_weight": "balanced"
+        },
+        "validation_macro_f1": 0.8671441476319525,
+        "validation_candidates": [
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 0.1,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.8333333333333334,
+                "validation_macro_f1": 0.8302968960863698
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 0.1,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.8333333333333334,
+                "validation_macro_f1": 0.8186432657977374
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 1.0,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.8333333333333334,
+                "validation_macro_f1": 0.8238095238095239
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 1.0,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.8333333333333334,
+                "validation_macro_f1": 0.8238095238095239
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 10.0,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.8125,
+                "validation_macro_f1": 0.8014899957428693
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        1
+                    ],
+                    "C": 10.0,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.8125,
+                "validation_macro_f1": 0.8014899957428693
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 0.1,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.7916666666666666,
+                "validation_macro_f1": 0.7880006703536115
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 0.1,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.8541666666666666,
+                "validation_macro_f1": 0.8438679347005671
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 1.0,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.8541666666666666,
+                "validation_macro_f1": 0.8438679347005671
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 1.0,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.875,
+                "validation_macro_f1": 0.8671441476319525
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 10.0,
+                    "class_weight": null
+                },
+                "validation_accuracy": 0.875,
+                "validation_macro_f1": 0.8671441476319525
+            },
+            {
+                "configuration": {
+                    "ngram_range": [
+                        1,
+                        2
+                    ],
+                    "C": 10.0,
+                    "class_weight": "balanced"
+                },
+                "validation_accuracy": 0.875,
+                "validation_macro_f1": 0.8671441476319525
+            }
+        ]
+    }
+}

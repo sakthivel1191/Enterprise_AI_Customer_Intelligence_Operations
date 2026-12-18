@@ -1,0 +1,112 @@
+[
+    {
+        "timestamp": "2026-12-18T05:51:46.591575+00:00",
+        "session_id": "test-agent-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 1538,
+        "completion_tokens": 329,
+        "total_tokens": 1867,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T05:51:52.523923+00:00",
+        "session_id": "test-agent-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 2077,
+        "completion_tokens": 281,
+        "total_tokens": 2358,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T05:58:02.766759+00:00",
+        "session_id": "test-agent-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 2706,
+        "completion_tokens": 585,
+        "total_tokens": 3291,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T05:58:18.497222+00:00",
+        "session_id": "test-agent-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 5228,
+        "completion_tokens": 554,
+        "total_tokens": 5782,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:01:39.223732+00:00",
+        "session_id": "72091be0-9249-463a-8cdd-59fc72ab1e07",
+        "model": "openrouter/free",
+        "prompt_tokens": 1907,
+        "completion_tokens": 55,
+        "total_tokens": 1962,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:01:44.212681+00:00",
+        "session_id": "72091be0-9249-463a-8cdd-59fc72ab1e07",
+        "model": "openrouter/free",
+        "prompt_tokens": 2085,
+        "completion_tokens": 294,
+        "total_tokens": 2379,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:12:58.767091+00:00",
+        "session_id": "session-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 1608,
+        "completion_tokens": 293,
+        "total_tokens": 1901,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:13:07.501051+00:00",
+        "session_id": "session-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 3024,
+        "completion_tokens": 433,
+        "total_tokens": 3457,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:17:32.379979+00:00",
+        "session_id": "session-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 3597,
+        "completion_tokens": 73,
+        "total_tokens": 3670,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    },
+    {
+        "timestamp": "2026-12-18T07:17:34.908908+00:00",
+        "session_id": "session-001",
+        "model": "openrouter/free",
+        "prompt_tokens": 3778,
+        "completion_tokens": 196,
+        "total_tokens": 3974,
+        "input_cost": 0.0,
+        "output_cost": 0.0,
+        "estimated_cost": 0.0
+    }
+]
