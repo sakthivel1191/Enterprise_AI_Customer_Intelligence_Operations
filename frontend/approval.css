@@ -1,0 +1,103 @@
+.approval-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+.approval-container h2 {
+    margin-top: 0;
+    color: #172554;
+    font-size: 22px;
+}
+#approval-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.approval-card {
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+.approval-card h3 {
+    margin: 0 0 10px;
+    color: #1e293b;
+    font-size: 16px;
+}
+.approval-card p {
+    margin: 6px 0;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+.approval-status {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 12px;
+    font-weight: 600;
+}
+.approval-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+.approval-actions button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.approval-actions .approve-button {
+    background: #15803d;
+}
+.approval-actions .approve-button:hover {
+    background: #166534;
+}
+.approval-actions .reject-button {
+    background: #dc2626;
+}
+.approval-actions .reject-button:hover {
+    background: #b91c1c;
+}
+.approval-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+#approval-status-message {
+    min-height: 20px;
+    margin-top: 12px;
+    color: #475569;
+    font-size: 13px;
+}
+.approval-empty {
+    padding: 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    color: #64748b;
+    text-align: center;
+}
+@media (max-width: 600px) {
+    .approval-container {
+        padding: 12px;
+    }
+    .approval-actions {
+        flex-direction: column;
+    }
+    .approval-actions button {
+        width: 100%;
+    }
+}

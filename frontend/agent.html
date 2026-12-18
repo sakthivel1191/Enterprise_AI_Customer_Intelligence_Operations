@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Agent</title>
+    <link rel="stylesheet" href="agent.css">
+    <link rel="stylesheet" href="approval.css">
+</head>
+<body>
+    <main class="agent-container">
+        <header>
+            <h1>Enterprise AI Agent</h1>
+            <p>AI-powered customer intelligence and operations assistant</p>
+        </header>
+        <section class="agent-auth">
+            <label for="apiKey">API Key</label>
+            <input
+                type="password"
+                id="apiKey"
+                placeholder="Enter your API key"
+                autocomplete="off"
+                required
+            >
+        </section>
+        <section class="agent-chat">
+            <div id="agent-messages" aria-live="polite">
+                <p class="agent-welcome">
+                    Welcome! Ask the AI agent to help with your business operations.
+                </p>
+            </div>
+            <form id="agent-form">
+                <textarea
+                    id="agent-input"
+                    placeholder="Enter your message..."
+                    maxlength="5000"
+                    rows="3"
+                    required
+                ></textarea>
+                <button type="submit" id="agent-run-button">
+                    Run Agent
+                </button>
+            </form>
+            <p id="agent-status" role="status" aria-live="polite"></p>
+        </section>
+        <section class="approval-container">
+            <h2>Human Approval Requests</h2>
+            <div id="approval-list">
+                <div class="approval-empty">
+                    No pending approval requests.
+                </div>
+            </div>
+            <p id="approval-status-message" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <script src="config.js"></script>
+    <script src="agent.js"></script>
+    <script src="approval.js"></script>
+</body>
+</html>

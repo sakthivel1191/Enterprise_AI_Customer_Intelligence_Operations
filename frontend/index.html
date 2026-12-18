@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Customer Intelligence Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px #00000015;
+        }
+        h1, h2, h3 {
+            color: #263c60;
+        }
+        h1 {
+            text-align: center;
+        }
+        input, textarea, button {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            margin-top: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+        textarea {
+            height: 90px;
+            resize: vertical;
+        }
+        button {
+            background: #263c60;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:disabled {
+            background: #888;
+            cursor: not-allowed;
+        }
+        .secondary-button {
+            background: #426b9a;
+        }
+        .section {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+        .section h2 {
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        #chat {
+            margin-top: 8px;
+            min-height: 0;
+            max-height: 450px;
+            overflow-y: auto;
+            padding: 0;
+            background: #f8f9fb;
+            border-radius: 8px;
+        }
+        #chat:empty {
+            display: none;
+        }
+        #chat:not(:empty) {
+            min-height: 80px;
+            padding: 15px;
+        }
+        .message {
+            padding: 12px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+        .user {
+            background: #e2edff;
+        }
+        .assistant {
+            background: #e8f5e9;
+        }
+        .status {
+            color: #666;
+            font-size: 13px;
+            margin-top: 10px;
+            white-space: pre-wrap;
+        }
+        #approvalPanel {
+            margin-top: 20px;
+        }
+        .approval-card {
+            margin-top: 12px;
+            padding: 15px;
+            background: #fff8e1;
+            border: 1px solid #e5d49b;
+            border-radius: 8px;
+        }
+        .approval-card button {
+            width: 48%;
+            display: inline-block;
+        }
+        .reject-button {
+            background: #a83232;
+        }
+        .activity-item {
+            padding: 15px;
+            margin-top: 12px;
+            background: #f1f4f8;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+        }
+        .agent-answer {
+            background: #f8f9fb;
+            border: 1px solid #dce3ed;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
+        .agent-answer h1,
+        .agent-answer h2,
+        .agent-answer h3 {
+            text-align: left;
+            margin-top: 18px;
+        }
+        .agent-answer table,
+        .history-message table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .agent-answer th,
+        .agent-answer td,
+        .history-message th,
+        .history-message td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .agent-answer th,
+        .history-message th {
+            background: #e8edf5;
+        }
+        .agent-answer ul,
+        .history-message ul {
+            padding-left: 25px;
+        }
+        .agent-answer li,
+        .history-message li {
+            margin-bottom: 6px;
+        }
+        .tool-success {
+            color: #187a36;
+            font-weight: bold;
+        }
+        .tool-failed {
+            color: #b3261e;
+            font-weight: bold;
+        }
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 12px;
+        }
+        .usage-card {
+            background: white;
+            padding: 15px;
+            border: 1px solid #dce3ed;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .usage-value {
+            font-size: 22px;
+            font-weight: bold;
+            color: #263c60;
+            margin-top: 8px;
+        }
+        .empty-state {
+            color: #777;
+            font-size: 14px;
+            padding: 10px 0;
+        }
+        #conversationHistory {
+            margin-top: 15px;
+        }
+        .history-message {
+            padding: 15px;
+            margin-top: 12px;
+            border-radius: 8px;
+            overflow-wrap: anywhere;
+            white-space: pre-wrap;
+        }
+        .history-user {
+            background: #e2edff;
+        }
+        .history-assistant {
+            background: #e8f5e9;
+        }
+        .history-role {
+            font-weight: bold;
+            color: #263c60;
+            margin-bottom: 8px;
+        }
+        .history-time {
+            font-size: 12px;
+            color: #666;
+            margin-top: 10px;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+            .container {
+                padding: 15px;
+            }
+            .usage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Enterprise AI Customer Intelligence Platform</h1>
+        <input
+            type="password"
+            id="apiKey"
+            placeholder="Enter your API key"
+            autocomplete="off"
+            aria-label="API key"
+        >
+        <input
+            type="text"
+            id="sessionId"
+            value="session-001"
+            maxlength="64"
+            placeholder="Session ID"
+            aria-label="Session ID"
+        >
+        <div class="section">
+            <h2>Knowledge Assistant</h2>
+            <div id="chat" aria-live="polite"></div>
+            <textarea
+                id="message"
+                maxlength="5000"
+                placeholder="Ask your question..."
+                aria-label="Your question"
+            ></textarea>
+            <button id="sendButton" onclick="sendMessage()">
+                Send RAG Message
+            </button>
+            <div class="status" id="status"></div>
+        </div>
+        <div class="section">
+            <h2>Autonomous AI Agent</h2>
+            <p>
+                Run the AI agent to perform multi-step tasks using
+                available business tools.
+            </p>
+            <textarea
+                id="agentMessage"
+                maxlength="5000"
+                placeholder="Enter a task for the AI agent..."
+                aria-label="AI agent task"
+            ></textarea>
+            <button
+                id="agentButton"
+                class="secondary-button"
+                onclick="runAgent()"
+            >
+                Run AI Agent
+            </button>
+
+            <div class="status" id="agentStatus"></div>
+
+            <div id="agentActivity" aria-live="polite"></div>
+        </div>
+
+        <div class="section">
+            <h2>Conversation History</h2>
+
+            <p>
+                View previous messages from your conversation session.
+            </p>
+
+            <button
+                type="button"
+                id="historyButton"
+                class="secondary-button"
+                onclick="loadConversationHistory()"
+            >
+                Load Conversation History
+            </button>
+
+            <div class="status" id="historyStatus"></div>
+
+            <div id="conversationHistory" aria-live="polite"></div>
+        </div>
+
+        <div class="section">
+            <h2>Human Approval Requests</h2>
+            <div id="approvalPanel"></div>
+        </div>
+
+    </div>
+
+    <script src="config.js"></script>
+    <script src="approval.js"></script>
+
+    <script>
+        const API_URL =
+            APP_CONFIG.API_BASE_URL + APP_CONFIG.CHAT_ENDPOINT;
+
+        const AGENT_URL =
+            APP_CONFIG.API_BASE_URL + APP_CONFIG.AGENT_ENDPOINT;
+
+        const HISTORY_URL =
+            APP_CONFIG.API_BASE_URL + "/history/";
+
+        function addMessage(role, content) {
+            const chat = document.getElementById("chat");
+            const message = document.createElement("div");
+
+            message.className = "message " + role;
+            message.textContent = content;
+
+            chat.appendChild(message);
+            chat.scrollTop = chat.scrollHeight;
+
+            return message;
+        }
+
+        function renderInline(text, parent) {
+            const pattern = /\*\*(.+?)\*\*|__(.+?)__/g;
+
+            let lastIndex = 0;
+            let match;
+
+            while ((match = pattern.exec(text)) !== null) {
+                parent.appendChild(
+                    document.createTextNode(
+                        text.slice(lastIndex, match.index)
+                    )
+                );
+
+                const strong = document.createElement("strong");
+                strong.textContent = match[1] || match[2];
+                parent.appendChild(strong);
+
+                lastIndex = pattern.lastIndex;
+            }
+
+            parent.appendChild(
+                document.createTextNode(text.slice(lastIndex))
+            );
+        }
+
+        function renderMarkdown(markdown, container) {
+            container.replaceChildren();
+
+            const cleaned = String(markdown)
+                .replace(/\\\*/g, "*")
+                .replace(/\\#/g, "#")
+                .replace(/\r\n/g, "\n");
+
+            const lines = cleaned.split("\n");
+
+            let index = 0;
+            let list = null;
+
+            while (index < lines.length) {
+                const line = lines[index].trim();
+
+                if (!line) {
+                    list = null;
+                    index++;
+                    continue;
+                }
+
+                if (/^---+$/.test(line)) {
+                    list = null;
+                    container.appendChild(
+                        document.createElement("hr")
+                    );
+                    index++;
+                    continue;
+                }
+
+                if (/^#{1,3}\s/.test(line)) {
+                    list = null;
+
+                    const level = line.match(/^#+/)[0].length;
+                    const heading = document.createElement("h" + level);
+
+                    renderInline(
+                        line.replace(/^#{1,3}\s+/, ""),
+                        heading
+                    );
+
+                    container.appendChild(heading);
+                    index++;
+                    continue;
+                }
+
+                if (/^[-*]\s/.test(line)) {
+                    if (!list || list.tagName !== "UL") {
+                        list = document.createElement("ul");
+                        container.appendChild(list);
+                    }
+
+                    const item = document.createElement("li");
+
+                    renderInline(
+                        line.replace(/^[-*]\s+/, ""),
+                        item
+                    );
+
+                    list.appendChild(item);
+                    index++;
+                    continue;
+                }
+
+                if (/^\|.*\|$/.test(line)) {
+                    list = null;
+
+                    const rows = [];
+
+                    while (
+                        index < lines.length &&
+                        /^\s*\|.*\|\s*$/.test(lines[index])
+                    ) {
+                        rows.push(
+                            lines[index]
+                                .trim()
+                                .replace(/^\||\|$/g, "")
+                                .split("|")
+                                .map(cell => cell.trim())
+                        );
+
+                        index++;
+                    }
+
+                    const table = document.createElement("table");
+                    const tbody = document.createElement("tbody");
+
+                    rows.forEach((cells, rowIndex) => {
+                        if (
+                            cells.every(cell =>
+                                /^:?-{3,}:?$/.test(cell)
+                            )
+                        ) {
+                            return;
+                        }
+
+                        const tr = document.createElement("tr");
+
+                        cells.forEach(cell => {
+                            const element = document.createElement(
+                                rowIndex === 0 ? "th" : "td"
+                            );
+
+                            renderInline(cell, element);
+                            tr.appendChild(element);
+                        });
+
+                        tbody.appendChild(tr);
+                    });
+
+                    table.appendChild(tbody);
+                    container.appendChild(table);
+                    continue;
+                }
+
+                list = null;
+
+                const paragraph = document.createElement("p");
+
+                renderInline(line, paragraph);
+
+                container.appendChild(paragraph);
+                index++;
+            }
+        }
+
+        function processSSEEvent(event, responseBox) {
+            const dataLines = event
+                .split(/\r?\n/)
+                .filter(line => line.startsWith("data:"))
+                .map(line => line.slice(5).trimStart());
+
+            if (dataLines.length === 0) {
+                return;
+            }
+
+            const data = dataLines.join("\n");
+
+            if (data.trim() === "[DONE]") {
+                return;
+            }
+
+            try {
+                const parsed = JSON.parse(data);
+
+                if (parsed.error) {
+                    responseBox.textContent +=
+                        "\n" + String(parsed.error);
+                    return;
+                }
+
+                if (parsed.content) {
+                    responseBox.textContent +=
+                        String(parsed.content);
+                }
+
+                if (parsed.sources) {
+                    responseBox.textContent +=
+                        "\n\nSources:\n" +
+                        JSON.stringify(parsed.sources, null, 2);
+                }
+
+                if (
+                    parsed.action_id &&
+                    typeof displayApproval === "function"
+                ) {
+                    displayApproval(parsed);
+                }
+
+            } catch {
+                responseBox.textContent += data;
+            }
+        }
+
+        async function sendMessage() {
+            const apiKey =
+                document.getElementById("apiKey").value.trim();
+
+            const sessionId =
+                document.getElementById("sessionId").value.trim();
+
+            const message =
+                document.getElementById("message").value.trim();
+
+            const button =
+                document.getElementById("sendButton");
+
+            const status =
+                document.getElementById("status");
+
+            const sessionPattern = /^[a-zA-Z0-9_-]{1,64}$/;
+
+            if (!apiKey || !sessionId || !message) {
+                status.textContent =
+                    "Please enter the API key, session ID, and message.";
+                return;
+            }
+
+            if (!sessionPattern.test(sessionId)) {
+                status.textContent = "Invalid session ID.";
+                return;
+            }
+
+            button.disabled = true;
+            status.textContent =
+                "Connecting to Knowledge Assistant...";
+
+            addMessage("user", message);
+
+            document.getElementById("message").value = "";
+
+            const responseBox = addMessage("assistant", "");
+
+            try {
+                const response = await fetch(API_URL, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "x-api-key": apiKey
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        session_id: sessionId
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(
+                        "Request failed with HTTP status " +
+                        response.status
+                    );
+                }
+
+                if (!response.body) {
+                    throw new Error(
+                        "Streaming response is unavailable."
+                    );
+                }
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+
+                let buffer = "";
+
+                while (true) {
+                    const result = await reader.read();
+
+                    if (result.done) {
+                        break;
+                    }
+
+                    buffer += decoder.decode(result.value, {
+                        stream: true
+                    });
+
+                    const events = buffer.split(/\r?\n\r?\n/);
+                    buffer = events.pop();
+
+                    for (const event of events) {
+                        processSSEEvent(event, responseBox);
+                    }
+
+                    document.getElementById("chat").scrollTop =
+                        document.getElementById("chat").scrollHeight;
+                }
+
+                buffer += decoder.decode();
+
+                if (buffer.trim()) {
+                    processSSEEvent(buffer, responseBox);
+                }
+
+                status.textContent =
+                    "Knowledge Assistant response completed.";
+
+            } catch (error) {
+                responseBox.textContent =
+                    "Unable to complete the request. " +
+                    error.message;
+
+                status.textContent = "Chat request failed.";
+
+            } finally {
+                button.disabled = false;
+            }
+        }
+
+        function createActivitySection(title) {
+            const section = document.createElement("div");
+            section.className = "activity-item";
+
+            const heading = document.createElement("h3");
+            heading.textContent = title;
+
+            section.appendChild(heading);
+
+            return section;
+        }
+
+        function displayToolActivity(tools, container) {
+            const section = createActivitySection("Tool Execution");
+
+            if (!Array.isArray(tools) || tools.length === 0) {
+                const empty = document.createElement("p");
+                empty.className = "empty-state";
+                empty.textContent = "No tool execution details returned.";
+                section.appendChild(empty);
+            } else {
+                tools.forEach(tool => {
+                    const item = document.createElement("p");
+
+                    const status = document.createElement("span");
+                    const success = tool.status === "success";
+
+                    status.className = success
+                        ? "tool-success"
+                        : "tool-failed";
+
+                    status.textContent = success
+                        ? "SUCCESS"
+                        : String(tool.status || "UNKNOWN").toUpperCase();
+
+                    item.textContent =
+                        String(tool.tool || "Unknown tool") + " - ";
+
+                    item.appendChild(status);
+                    section.appendChild(item);
+                });
+            }
+
+            container.appendChild(section);
+        }
+
+        function displayTokenUsage(usage, costSummary, container) {
+            const section = createActivitySection("Token Usage");
+
+            const grid = document.createElement("div");
+            grid.className = "usage-grid";
+
+            const promptTokens =
+                usage?.prompt_tokens ??
+                costSummary?.total_prompt_tokens ??
+                0;
+
+            const completionTokens =
+                usage?.completion_tokens ??
+                costSummary?.total_completion_tokens ??
+                0;
+
+            const totalTokens =
+                usage?.total_tokens ??
+                costSummary?.total_tokens ??
+                0;
+
+            const values = [
+                ["Prompt Tokens", promptTokens],
+                ["Completion Tokens", completionTokens],
+                ["Total Tokens", totalTokens]
+            ];
+
+            values.forEach(([label, value]) => {
+                const card = document.createElement("div");
+                card.className = "usage-card";
+
+                const name = document.createElement("div");
+                name.textContent = label;
+
+                const number = document.createElement("div");
+                number.className = "usage-value";
+                number.textContent =
+                    Number(value).toLocaleString();
+
+                card.appendChild(name);
+                card.appendChild(number);
+                grid.appendChild(card);
+            });
+
+            section.appendChild(grid);
+
+            const cost = costSummary?.estimated_cost;
+
+            if (cost !== undefined && cost !== null) {
+                const costText = document.createElement("p");
+                costText.textContent =
+                    "Estimated cost: " + cost;
+                section.appendChild(costText);
+            }
+
+            container.appendChild(section);
+        }
+
+        function displayAgentResult(result, task) {
+            const activity =
+                document.getElementById("agentActivity");
+
+            activity.replaceChildren();
+
+            const taskSection = createActivitySection("Task");
+
+            const taskText = document.createElement("p");
+            taskText.textContent = task;
+
+            taskSection.appendChild(taskText);
+            activity.appendChild(taskSection);
+
+            const answerSection =
+                createActivitySection("Agent Answer");
+
+            const answer = document.createElement("div");
+            answer.className = "agent-answer";
+
+            if (result.answer) {
+                renderMarkdown(result.answer, answer);
+            } else {
+                answer.textContent =
+                    "The agent did not return an answer.";
+            }
+
+            answerSection.appendChild(answer);
+            activity.appendChild(answerSection);
+
+            displayToolActivity(result.activity, activity);
+
+            displayTokenUsage(
+                result.token_usage,
+                result.cost_summary,
+                activity
+            );
+
+            if (result.pending_approvals?.length) {
+                result.pending_approvals.forEach(approval => {
+                    if (typeof displayApproval === "function") {
+                        displayApproval(approval);
+                    }
+                });
+            }
+
+            const iterations = document.createElement("p");
+            iterations.className = "empty-state";
+            iterations.textContent =
+                "Agent iterations: " +
+                (result.iterations ?? "Not provided");
+
+            activity.appendChild(iterations);
+        }
+
+        async function runAgent() {
+            const apiKey =
+                document.getElementById("apiKey").value.trim();
+
+            const sessionId =
+                document.getElementById("sessionId").value.trim();
+
+            const message =
+                document.getElementById("agentMessage").value.trim();
+
+            const button =
+                document.getElementById("agentButton");
+
+            const status =
+                document.getElementById("agentStatus");
+
+            const activity =
+                document.getElementById("agentActivity");
+
+            const sessionPattern = /^[a-zA-Z0-9_-]{1,64}$/;
+
+            if (!apiKey || !sessionId || !message) {
+                status.textContent =
+                    "Please enter the API key, session ID, and agent task.";
+                return;
+            }
+
+            if (!sessionPattern.test(sessionId)) {
+                status.textContent = "Invalid session ID.";
+                return;
+            }
+
+            button.disabled = true;
+            status.textContent = "Running AI Agent...";
+            activity.replaceChildren();
+
+            try {
+                const response = await fetch(AGENT_URL, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "x-api-key": apiKey
+                    },
+                    body: JSON.stringify({
+                        message: message,
+                        session_id: sessionId
+                    })
+                });
+
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(
+                        result.detail ||
+                        result.message ||
+                        "Agent request failed with HTTP status " +
+                        response.status
+                    );
+                }
+
+                if (result.status === "failed" ||
+                    result.status === "error") {
+                    throw new Error(
+                        result.answer ||
+                        result.error ||
+                        "The agent could not complete the task."
+                    );
+                }
+
+                displayAgentResult(result, message);
+
+                status.textContent =
+                    "AI Agent task completed.";
+
+                document.getElementById("agentMessage").value = "";
+
+            } catch (error) {
+                status.textContent =
+                    "AI Agent failed: " + error.message;
+
+                const errorSection =
+                    createActivitySection("Agent Error");
+
+                const errorText = document.createElement("p");
+                errorText.textContent = error.message;
+
+                errorSection.appendChild(errorText);
+                activity.replaceChildren(errorSection);
+
+            } finally {
+                button.disabled = false;
+            }
+        }
+
+        async function loadConversationHistory() {
+            const apiKey =
+                document.getElementById("apiKey").value.trim();
+
+            const sessionId =
+                document.getElementById("sessionId").value.trim();
+
+            const button =
+                document.getElementById("historyButton");
+
+            const status =
+                document.getElementById("historyStatus");
+
+            const container =
+                document.getElementById("conversationHistory");
+
+            const sessionPattern = /^[a-zA-Z0-9_-]{1,64}$/;
+
+            if (!apiKey || !sessionId) {
+                status.textContent =
+                    "Please enter the API key and session ID.";
+                return;
+            }
+
+            if (!sessionPattern.test(sessionId)) {
+                status.textContent = "Invalid session ID.";
+                return;
+            }
+
+            button.disabled = true;
+            status.textContent = "Loading conversation history...";
+            container.replaceChildren();
+
+            try {
+                const response = await fetch(
+                    HISTORY_URL + encodeURIComponent(sessionId),
+                    {
+                        method: "GET",
+                        headers: {
+                            "x-api-key": apiKey
+                        }
+                    }
+                );
+
+                const result = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(
+                        result.detail ||
+                        "Unable to load conversation history. HTTP " +
+                        response.status
+                    );
+                }
+
+                if (result.status !== "success") {
+                    throw new Error(
+                        "Unexpected conversation history response."
+                    );
+                }
+
+                const messages = result.messages || [];
+
+                if (messages.length === 0) {
+                    const empty = document.createElement("p");
+                    empty.className = "empty-state";
+                    empty.textContent =
+                        "No conversation history found for this session.";
+
+                    container.appendChild(empty);
+
+                    status.textContent =
+                        "No previous messages found.";
+
+                    return;
+                }
+
+                messages.forEach(message => {
+                    const card = document.createElement("div");
+
+                    const role = String(
+                        message.role || "unknown"
+                    ).toLowerCase();
+
+                    card.className = "history-message";
+
+                    if (role === "user") {
+                        card.classList.add("history-user");
+                    } else if (role === "assistant") {
+                        card.classList.add("history-assistant");
+                    }
+
+                    const heading = document.createElement("div");
+                    heading.className = "history-role";
+
+                    heading.textContent =
+                        role.charAt(0).toUpperCase() +
+                        role.slice(1);
+
+                    const content = document.createElement("div");
+                    if (role === "assistant") {
+                        renderMarkdown(
+                            message.content || "",
+                            content
+                        );
+                    } else {
+                        content.textContent =
+                            String(message.content || "");
+                    }
+
+                    const timestamp = document.createElement("div");
+                    timestamp.className = "history-time";
+
+                    const date = message.created_at
+                        ? new Date(message.created_at)
+                        : null;
+
+                    timestamp.textContent =
+                        date && !Number.isNaN(date.getTime())
+                            ? date.toLocaleString()
+                            : "Time unavailable";
+
+                    card.appendChild(heading);
+                    card.appendChild(content);
+                    card.appendChild(timestamp);
+
+                    container.appendChild(card);
+                });
+
+                status.textContent =
+                    "Loaded " + result.total_messages +
+                    " conversation message(s).";
+
+            } catch (error) {
+                console.error(
+                    "Conversation history loading failed:",
+                    error
+                );
+
+                status.textContent = error.message;
+
+                const errorMessage = document.createElement("p");
+                errorMessage.className = "empty-state";
+                errorMessage.textContent =
+                    "Unable to display conversation history.";
+
+                container.appendChild(errorMessage);
+
+            } finally {
+                button.disabled = false;
+            }
+        }
+    </script>
+
+</body>
+</html>
